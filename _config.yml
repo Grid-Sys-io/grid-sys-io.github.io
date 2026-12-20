@@ -1,0 +1,6 @@
+title: Daily Insights
+description: Automated daily articles on your chosen topic.
+baseurl: ""
+url: "https://grid-sys-io.github.io"
+markdown: kramdown
+permalink: /:title/
